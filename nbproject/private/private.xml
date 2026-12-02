@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/vitor/OneDrive/Documentos/IFRS/ADS/5%20semestre/POO%201/Projeto%20Final/projetoFinalVitorSantos/src/dao/FiscalDAO.java</file>
+            <file>file:/C:/Users/vitor/OneDrive/Documentos/IFRS/ADS/5%20semestre/POO%201/Projeto%20Final/projetoFinalVitorSantos/src/model/Endereco.java</file>
+            <file>file:/C:/Users/vitor/OneDrive/Documentos/IFRS/ADS/5%20semestre/POO%201/Projeto%20Final/projetoFinalVitorSantos/src/database/ConexaoBD.java</file>
+            <file>file:/C:/Users/vitor/OneDrive/Documentos/IFRS/ADS/5%20semestre/POO%201/Projeto%20Final/projetoFinalVitorSantos/src/model/Pessoa.java</file>
+            <file>file:/C:/Users/vitor/OneDrive/Documentos/IFRS/ADS/5%20semestre/POO%201/Projeto%20Final/projetoFinalVitorSantos/src/dto/DenunciaDTO.java</file>
+            <file>file:/C:/Users/vitor/OneDrive/Documentos/IFRS/ADS/5%20semestre/POO%201/Projeto%20Final/projetoFinalVitorSantos/src/model/Fiscal.java</file>
+            <file>file:/C:/Users/vitor/OneDrive/Documentos/IFRS/ADS/5%20semestre/POO%201/Projeto%20Final/projetoFinalVitorSantos/src/dao/DenunciaDAO.java</file>
+            <file>file:/C:/Users/vitor/OneDrive/Documentos/IFRS/ADS/5%20semestre/POO%201/Projeto%20Final/projetoFinalVitorSantos/src/model/Denuncia.java</file>
+            <file>file:/C:/Users/vitor/OneDrive/Documentos/IFRS/ADS/5%20semestre/POO%201/Projeto%20Final/projetoFinalVitorSantos/src/control/Processador.java</file>
+            <file>file:/C:/Users/vitor/OneDrive/Documentos/IFRS/ADS/5%20semestre/POO%201/Projeto%20Final/projetoFinalVitorSantos/src/dao/OperacoesDAO.java</file>
+            <file>file:/C:/Users/vitor/OneDrive/Documentos/IFRS/ADS/5%20semestre/POO%201/Projeto%20Final/projetoFinalVitorSantos/src/database/InicializadorBD.java</file>
+            <file>file:/C:/Users/vitor/OneDrive/Documentos/IFRS/ADS/5%20semestre/POO%201/Projeto%20Final/projetoFinalVitorSantos/src/view/ListaDenuncia.java</file>
+            <file>file:/C:/Users/vitor/OneDrive/Documentos/IFRS/ADS/5%20semestre/POO%201/Projeto%20Final/projetoFinalVitorSantos/src/view/ListaFiscal.java</file>
+            <file>file:/C:/Users/vitor/OneDrive/Documentos/IFRS/ADS/5%20semestre/POO%201/Projeto%20Final/projetoFinalVitorSantos/src/model/Corretor.java</file>
+            <file>file:/C:/Users/vitor/OneDrive/Documentos/IFRS/ADS/5%20semestre/POO%201/Projeto%20Final/projetoFinalVitorSantos/src/view/DenunciaView.java</file>
+        </group>
+    </open-files>
+</project-private>
